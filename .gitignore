@@ -1,0 +1,46 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# ---- Secrets / local config ----
+.env
+!.env.example
+!demo/.env.demo
+
+# ---- Dataset & training outputs (download the data from Kaggle) ----
+# Only a 180-image balanced sample is committed (backend/data/reference_drawings).
+CDT_dataset/
+backend/shap_background/
+research/outputs/
+*.pt
+.ipynb_checkpoints/
+
+# ---- Demo launcher logs ----
+demo/.logs/
+
+# ---- Backend runtime data ----
+backend/local_storage/
+backend/artifacts/*
+!backend/artifacts/best_model.pth
+
+# ---- Flutter build outputs ----
+mobile/build/
+mobile/.dart_tool/
+mobile/.flutter-plugins-dependencies
+mobile/android/local.properties
+*.apk
+*.aab
+
+# ---- IDE / OS ----
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Local Kaggle training runs (checkpoints are large) ----
+training_results/

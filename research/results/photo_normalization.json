@@ -1,0 +1,43 @@
+{
+  "images": 120,
+  "accuracy": {
+    "scan": 0.9333333333333333,
+    "scan + normaliser": 0.9333333333333333,
+    "phone photo": 0.2,
+    "phone photo + normaliser": 0.925
+  },
+  "per_class": {
+    "scan": [
+      1.0,
+      0.9,
+      0.9,
+      1.0,
+      0.85,
+      0.95
+    ],
+    "scan + normaliser": [
+      1.0,
+      0.9,
+      0.9,
+      1.0,
+      0.85,
+      0.95
+    ],
+    "phone photo": [
+      1.0,
+      0.1,
+      0.0,
+      0.05,
+      0.05,
+      0.0
+    ],
+    "phone photo + normaliser": [
+      0.95,
+      1.0,
+      0.9,
+      0.95,
+      0.8,
+      0.95
+    ]
+  }
+}

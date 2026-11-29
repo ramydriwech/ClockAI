@@ -1,0 +1,13 @@
+# Research notebooks (00-03). Kaggle images already ship with all of these.
+torch>=2.3
+torchvision>=0.18
+numpy>=1.26
+scipy>=1.11
+pillow>=10
+matplotlib>=3.8
+seaborn>=0.13
+scikit-learn>=1.4
+shap>=0.46
+tqdm>=4.66
+jupyter
+# 03_photo_domain_gap also imports the backend: pip install -r ../backend/requirements.txt

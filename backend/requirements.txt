@@ -1,0 +1,15 @@
+fastapi>=0.116,<1
+uvicorn[standard]>=0.35,<1
+motor>=3.6,<4
+mongomock-motor>=0.0.35,<1
+pydantic-settings>=2.6,<3
+python-jose[cryptography]>=3.3,<4
+passlib[bcrypt]>=1.7,<2
+python-multipart>=0.0.20,<1
+boto3>=1.36,<2
+pillow>=11.1,<12
+numpy>=1.26,<3
+torch>=2.3,<3
+torchvision>=0.18,<1
+shap>=0.46,<1
+email-validator>=2.2,<3

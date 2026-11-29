@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use ClockAI, please cite it as below."
+title: "ClockAI: Automated Alzheimer's Screening via the Clock Drawing Test with Explainable AI"
+type: software
+authors:
+  - family-names: Rekik
+    given-names: Mustapha
+  - family-names: Driouech
+    given-names: Rami
+date-released: 2026-05-01
+license: MIT
+keywords:
+  - clock drawing test
+  - alzheimer's disease
+  - dementia screening
+  - explainable AI
+  - SHAP
+  - MobileNetV3
+  - flutter
+  - fastapi
+abstract: >-
+  End-to-end system for automatic Clock Drawing Test scoring: a MobileNetV3-Large
+  classifier over six ordinal CDT scores, SHAP explanations, and a Flutter + FastAPI
+  clinical application with clinician review and feedback-driven fine-tuning.
+  Academic project at SUP'COM (Ecole Superieure des Communications de Tunis),
+  supervised by Amel Ben Azza.
