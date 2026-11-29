@@ -376,7 +376,7 @@ The clock drawings come from the Kaggle dataset [`classed_CDT`](https://www.kagg
   author = {Rekik, Mustapha and Driouech, Rami},
   year   = {2026},
   note   = {Academic project, SUP'COM. Supervised by Amel Ben Azza},
-  howpublished = {\url{https://github.com/ramydriwech/CDT-AI}}
+  howpublished = {\url{https://github.com/ramydriwech/ClockAI}}
 }
 ```
 

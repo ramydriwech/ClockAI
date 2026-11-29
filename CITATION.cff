@@ -9,6 +9,7 @@ authors:
     given-names: Rami
 date-released: 2026-05-01
 license: MIT
+repository-code: "https://github.com/ramydriwech/ClockAI"
 keywords:
   - clock drawing test
   - alzheimer's disease
